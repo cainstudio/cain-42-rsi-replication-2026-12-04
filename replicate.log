@@ -1,0 +1,79 @@
+cain-42-arc-scoring-bug 0 982a87ef8212
+cain-42-arc-results-ledger 0 832eebc324f5
+cain-42-rsi-capacity 0 93c020adc94e
+cain-42-rsi-capacity-scaling 0 b8a123848168
+cain-42-arc-near-miss 0 0496f2e25ce9
+cain-42-trinity-audits 0 518bed5e7486
+{
+ "schema": "cain42.replication.v1",
+ "repos": [
+  {
+   "repo": "cain-42-arc-scoring-bug",
+   "clone": true,
+   "sha": "982a87ef8212189ac2986768db9658410ee0129c",
+   "verifier": "verify_offline.py",
+   "exit": 0,
+   "tail": [
+    " \"status\": \"PASS\"",
+    "}"
+   ]
+  },
+  {
+   "repo": "cain-42-arc-results-ledger",
+   "clone": true,
+   "sha": "832eebc324f5e894580c94db06b865b5bf86460a",
+   "verifier": "verify_ledger.py",
+   "exit": 0,
+   "tail": [
+    "}",
+    "PASS"
+   ]
+  },
+  {
+   "repo": "cain-42-rsi-capacity",
+   "clone": true,
+   "sha": "93c020adc94e8cdca779eddba7a40d581f88db83",
+   "verifier": "verify_offline.py",
+   "exit": 0,
+   "tail": [
+    "}",
+    "PASS"
+   ]
+  },
+  {
+   "repo": "cain-42-rsi-capacity-scaling",
+   "clone": true,
+   "sha": "b8a123848168faf92b9bfb9d3ec5848f346ec5d6",
+   "verifier": "verify_offline.py",
+   "exit": 0,
+   "tail": [
+    "}",
+    "PASS"
+   ]
+  },
+  {
+   "repo": "cain-42-arc-near-miss",
+   "clone": true,
+   "sha": "0496f2e25ce9cb60091c382955e001a816160f5a",
+   "verifier": "verify_offline.py",
+   "exit": 0,
+   "tail": [
+    "}",
+    "PASS"
+   ]
+  },
+  {
+   "repo": "cain-42-trinity-audits",
+   "clone": true,
+   "sha": "518bed5e7486737b51b9676a9eaa04531a11b863",
+   "verifier": "verify_trinity.py",
+   "exit": 0,
+   "tail": [
+    "}",
+    "PASS"
+   ]
+  }
+ ],
+ "passed": 6,
+ "total": 6
+}
